@@ -1,0 +1,9 @@
+seed:
+  split: 42
+  training: 123
+lr: 0.001
+batch_size: 64
+epochs: 10
+model_name: mlp
+activation: swish
+schedule: cosine

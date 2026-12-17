@@ -1,0 +1,14 @@
+defaults:
+  - model: mlp
+  - profile: quick
+  - _self_
+
+seed:
+  split: 42
+  training: 123
+model_name: ${model.name}
+lr: ${profile.lr}
+epochs: ${profile.epochs}
+batch_size: 64
+activation: swish
+schedule: cosine

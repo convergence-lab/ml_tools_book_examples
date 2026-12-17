@@ -1,0 +1,7 @@
+*
+!pyproject.toml
+!uv.lock
+!*.py
+!config.yaml
+!conf/
+!conf/**
